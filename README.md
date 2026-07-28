@@ -23,4 +23,4 @@
 ### 📫 Connect with Me
 - Email: shanrajc72@gmail.com
 - GitHub: https://github.com/Shanraj333
-- LinkedIn: https://www.linkedin.com/in/shanraj-c-57a935351/
+- LinkedIn: https://www.linkedin.com/in/shanrajc
